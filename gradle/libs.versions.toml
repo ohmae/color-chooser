@@ -17,8 +17,8 @@ junit = "4.13.2"
 robolectric = "4.18.1"
 
 activityCompose = "1.13.0"
-composeBom = "2026.11.01"
-compose = "1.13.0"
+composeBom = "2026.12.00"
+compose = "1.13.1"
 material3 = "1.5.0"
 
 ktlint = "1.8.0"
