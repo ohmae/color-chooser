@@ -16,7 +16,7 @@ androidxNavigation = "2.10.2"
 junit = "4.13.2"
 robolectric = "4.18.1"
 
-activityCompose = "1.13.0"
+activityCompose = "1.13.1"
 composeBom = "2026.12.00"
 compose = "1.13.1"
 material3 = "1.5.0"
