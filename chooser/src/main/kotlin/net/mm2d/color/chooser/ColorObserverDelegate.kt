@@ -11,7 +11,8 @@ import kotlinx.coroutines.launch
 
 internal class ColorObserverDelegate<T>(
     private val target: T,
-) where T : View,
+)
+    where T : View,
           T : FlowCollector<Int> {
     private val scope = CoroutineScope(Job() + Dispatchers.Main)
     private var job: Job? = null

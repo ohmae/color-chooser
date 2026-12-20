@@ -21,7 +21,7 @@ composeBom = "2026.12.00"
 compose = "1.13.1"
 material3 = "1.5.0"
 
-ktlint = "1.8.0"
+ktlint = "2.0.0"
 
 [libraries]
 # classPath
@@ -32,7 +32,7 @@ dependencyGuardPlugin = { group = "com.dropbox.dependency-guard", name = "depend
 vanniktechMavenPublish = { group = "com.vanniktech", name = "gradle-maven-publish-plugin", version.ref = "vanniktechMavenPublish" }
 kotlinxValidator = { group = "org.jetbrains.kotlinx", name = "binary-compatibility-validator", version.ref = "kotlinxValidator" }
 
-ktlint = { group = "com.pinterest.ktlint", name = "ktlint-cli", version.ref = "ktlint" }
+ktlint = { group = "io.github.ktlint.core", name = "ktlint-cli", version.ref = "ktlint" }
 
 # implementation
 #noinspection UnusedVersionCatalogEntry
